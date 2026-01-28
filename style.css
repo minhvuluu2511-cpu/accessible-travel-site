@@ -1,0 +1,97 @@
+/* Skip link */
+.skip-link {
+    position: absolute;
+    left: -999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background-color: #000;
+    color: #fff;
+    padding: 8px;
+    z-index: 100;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation (Flex) */
+.nav-flex {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #333333;
+    padding: 15px;
+}
+
+.nav-flex a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+/* Hover effect */
+.nav-flex a:hover {
+    background-color: #555555;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+/* Images – box model */
+img {
+    border: 3px solid #333;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 45% 45%;
+    justify-content: space-between;
+    row-gap: 20px;
+}
+
+/* Grid images only */
+.grid img {
+    width: 100%;
+}
+
+/* Flex */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+/* nth-child */
+.flex img:nth-child(even) {
+    border-radius: 50%;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
